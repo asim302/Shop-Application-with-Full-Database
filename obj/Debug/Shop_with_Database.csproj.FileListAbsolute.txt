@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\Shop Managent System\obj\Debug\Shop_with_Database.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Shop Managent System\obj\Debug\Shop_with_Database.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Shop Managent System\bin\Debug\Shop Managent System.exe.config
+C:\Users\User\source\repos\Shop Managent System\bin\Debug\Shop Managent System.exe
+C:\Users\User\source\repos\Shop Managent System\bin\Debug\Shop Managent System.pdb
+C:\Users\User\source\repos\Shop Managent System\obj\Debug\Shop Managent System.exe
+C:\Users\User\source\repos\Shop Managent System\obj\Debug\Shop Managent System.pdb
+C:\Users\User\source\repos\Shop Managent System\obj\Debug\Shop Managent System.exe.config
+C:\Users\User\source\repos\Shop_With_Full_Database\bin\Debug\Shop Managent System.exe.config
+C:\Users\User\source\repos\Shop_With_Full_Database\bin\Debug\Shop Managent System.exe
+C:\Users\User\source\repos\Shop_With_Full_Database\bin\Debug\Shop Managent System.pdb
+C:\Users\User\source\repos\Shop_With_Full_Database\obj\Debug\Shop_with_Database.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Shop_With_Full_Database\obj\Debug\Shop Managent System.exe.config
+C:\Users\User\source\repos\Shop_With_Full_Database\obj\Debug\Shop_with_Database.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Shop_With_Full_Database\obj\Debug\Shop Managent System.exe
+C:\Users\User\source\repos\Shop_With_Full_Database\obj\Debug\Shop Managent System.pdb
